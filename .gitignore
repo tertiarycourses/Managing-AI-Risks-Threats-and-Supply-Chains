@@ -1,0 +1,21 @@
+# Public repo: only the README and the module's lab simulators are published.
+# Theory decks, Learner Guides, Lesson Plans and assessment material stay local.
+/*
+!/README.md
+!/.gitignore
+!/.github/
+!/simulators/
+!/screenshot.png
+
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+.playwright-mcp/
+
+# Distribution archives (rebuildable — never pushed to GitHub)
+*.zip
+
+# Source material the project was derived from — not ours to republish.
+**/reference/
